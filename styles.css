@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: system-ui, sans-serif;
+  background: #F4F1EC;
+  color: #1B1A19;
+}
+
+h1 {
+  font-size: 34px;
+}
