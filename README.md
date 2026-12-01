@@ -11,4 +11,10 @@
 
 ## Как открыть
 
-Склонируйте [репозиторий сайта-визитки](https://github.com/MaximBytecamp/sait-vizitka), затем откройте файл `index.html` в браузере.
+Склонируйте репозиторий:
+
+```bash
+git clone https://github.com/MaximBytecamp/sait-vizitka.git
+```
+
+Перейдите в папку `sait-vizitka` и откройте файл `index.html` в браузере.
